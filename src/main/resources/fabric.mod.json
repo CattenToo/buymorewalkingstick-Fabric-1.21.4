@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "buymorewalkingstick",
+	"version": "1.0.0",
+	"name": "BuymoreWalkingStick",
+	"description": "Displays block name and coordinates when right-clicking blocks with a stick (client-only).",
+	"authors": ["arnett"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"name.modid.BuymoreWalkingStickClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"fabric": "*",
+		"minecraft": "1.21.4"
+	}
+}
